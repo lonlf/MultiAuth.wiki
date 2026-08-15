@@ -2,7 +2,7 @@
 
 MultiAuth is a Minecraft authentication plugin that supports **mixed verification of premium and offline players**, running on both **Spigot/Paper** and **Velocity**.
 
-[简体中文](Home.md) · **English**
+[简体中文](Home) · **English**
 
 ## Core Features
 
@@ -14,12 +14,3 @@ MultiAuth is a Minecraft authentication plugin that supports **mixed verificatio
 - **Dual-platform support**: Spigot standalone mode (`proxy=false`) and Velocity proxy mode (`proxy=true`)
 - **Database**: SQLite (default) + MySQL (HikariCP connection pool, optional SSL), scheduled backups, SQLite↔MySQL migration
 - **i18n**: bundled `zh_cn` / `en_gb` language files, automatically selected from the system locale on first startup
-
-## Quick Navigation
-
-| Page | Content |
-|---|---|
-| [Installation](Installation-EN.md) | Requirements, standalone & proxy deployment |
-| [Configuration](Configuration-EN.md) | Config files and key options |
-| [Commands](Commands-EN.md) | Player/admin commands, permissions, info & status |
-| [Troubleshooting](Troubleshooting-EN.md) | Common deployment & usage issues |

@@ -1,6 +1,6 @@
 # MultiAuth
 
-**中文** · [English](Home-EN.md)
+**中文** · [English](Home-EN)
 
 MultiAuth 是一个支持**正版与离线玩家混合验证**的 Minecraft 认证插件，同时支持 **Spigot/Paper** 与 **Velocity** 平台。
 
@@ -14,13 +14,3 @@ MultiAuth 是一个支持**正版与离线玩家混合验证**的 Minecraft 认�
 - **双平台支持**：Spigot 独立模式（`proxy=false`）与 Velocity 代理模式（`proxy=true`）
 - **数据库**：SQLite（默认）+ MySQL（HikariCP 连接池、可选 SSL）、定时备份、SQLite↔MySQL 迁移
 - **国际化**：内置 `zh_cn` / `en_gb` 语言文件，首次启动按系统语言自动选择
-
-## 快速导航
-
-| 页面 | 内容 |
-|---|---|
-| [安装](Installation.md) | 环境要求、独立/代理两种部署步骤 |
-| [配置](Configuration.md) | 配置文件与主要配置项 |
-| [常见问题](Troubleshooting.md) | 部署与使用中的常见问题 |
-| [命令与权限](Commands.md) | 玩家/管理命令、权限节点、info 与 status 说明 |
-
