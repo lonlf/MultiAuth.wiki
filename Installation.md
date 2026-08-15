@@ -214,8 +214,3 @@ database:
 - Mojang API 状态（正常 / 宕机 / 未启用）
 - 总历史玩家数
 - 正版玩家数
-
-## 相关文档
-
-- [配置](Configuration.md) — 配置文件详解
-- [常见问题](Troubleshooting.md) — 部署与使用中的常见问题

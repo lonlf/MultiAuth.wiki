@@ -214,8 +214,3 @@ The output should include:
 - Mojang API status (up / down / not enabled)
 - Total historical player count
 - Premium player count
-
-## Related Docs
-
-- [Configuration](Configuration-EN.md) — config file details
-- [Troubleshooting](Troubleshooting-EN.md) — common deployment & usage issues

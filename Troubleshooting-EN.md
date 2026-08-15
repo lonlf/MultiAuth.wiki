@@ -54,9 +54,3 @@ UUID[O] - YYYYYYYY-YYYY-YYYY-YYYY-YYYYYYYYYYYY
 - Set XConomy's `UUID-mode` to `Online` or `SemiOnline` (supports both premium and offline players)
 
 Reference: [XConomy issue #86](https://github.com/YiC200333/XConomy/issues/86)
-
-## Related Docs
-
-- [Installation](Installation-EN.md) — installation & deployment
-- [Configuration](Configuration-EN.md) — config file details
-- [Commands](Commands-EN.md) — player/admin commands & permissions
