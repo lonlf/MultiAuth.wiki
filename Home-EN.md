@@ -13,4 +13,5 @@ MultiAuth is a Minecraft authentication plugin that supports **mixed verificatio
 - **Security hardening**: failed-attempt counters and cooldowns, per-IP account limits, IP-change warnings, and geo-IP anomaly detection (offline ip2region lookup)
 - **Dual-platform support**: Spigot standalone mode (`proxy=false`) and Velocity proxy mode (`proxy=true`)
 - **Database**: SQLite (default) + MySQL (HikariCP connection pool, optional SSL), scheduled backups, SQLite↔MySQL migration
+- **Player playtime stats**: first login, last logout, total playtime, today's playtime and continuous online time (configurable offline grace); `/multiauth stats` and PlaceholderAPI support
 - **i18n**: bundled `zh_cn` / `en_gb` language files, automatically selected from the system locale on first startup

@@ -13,4 +13,5 @@ MultiAuth 是一个支持**正版与离线玩家混合验证**的 Minecraft 认�
 - **安全增强**：失败计数与冷却、单 IP 账号数量限制、IP 变更警告、异地登录检测（ip2region 离线查询）
 - **双平台支持**：Spigot 独立模式（`proxy=false`）与 Velocity 代理模式（`proxy=true`）
 - **数据库**：SQLite（默认）+ MySQL（HikariCP 连接池、可选 SSL）、定时备份、SQLite↔MySQL 迁移
+- **玩家游玩统计**：首次登录、上次离线、总游玩时间、当日游玩时间、连续在线时长（可配置离线宽限）；`/multiauth stats` 与 PlaceholderAPI 支持
 - **国际化**：内置 `zh_cn` / `en_gb` 语言文件，首次启动按系统语言自动选择
